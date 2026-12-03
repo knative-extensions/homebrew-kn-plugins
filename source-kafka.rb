@@ -1,26 +1,26 @@
 # Generated through hack/update-codegen.sh. Don't edit manually.
 # Next line is used to identify version of the file.
-# source-kafka_version:1.24.0
+# source-kafka_version:1.24.1
 require "fileutils"
 
 class SourceKafka < Formula
   homepage "https://github.com/knative-extensions/kn-plugin-source-kafka"
 
-  v = "knative-v1.24.0"
+  v = "knative-v1.24.1"
   version v
 
   if OS.mac? && Hardware::CPU.intel?
     url "https://github.com/knative-extensions/kn-plugin-source-kafka/releases/download/#{v}/kn-source-kafka-darwin-amd64"
-    sha256 "d10a460a0299a2709bb034ac4408b63c95e1bcf5943066e71637153f342e211e"
+    sha256 "94121f84fcd22b73d12a5ab5ef28e5e56dbf6c759a237cc1ac4ec81af1509aca"
   elsif OS.mac? && Hardware::CPU.arm?
     url "https://github.com/knative-extensions/kn-plugin-source-kafka/releases/download/#{v}/kn-source-kafka-darwin-arm64"
-    sha256 "995ab64d54c0be250018069d1b03efbccc2ca3be330a6ffbdf27fe24660f74e8"
+    sha256 "40d78a11cd94465e7b9c695f6f72850f0fbf6f320e5760d272d05c67bf1499b3"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://github.com/knative-extensions/kn-plugin-source-kafka/releases/download/#{v}/kn-source-kafka-linux-arm64"
-    sha256 "dbbbf678c747b04d03ce15eb2308eb7a59facb13b96af285e98cf2bee8a9ceef"
+    sha256 "70bb58ffc4c9834993893bf3c3cdc91678ca20d9e67c4c7aeef5b9dbc112f5b3"
   else
     url "https://github.com/knative-extensions/kn-plugin-source-kafka/releases/download/#{v}/kn-source-kafka-linux-amd64"
-    sha256 "69514a360b95b4541a4dfdf01473260d4186ba024f1bfd137e7f21c0d094a16e"
+    sha256 "fd724a0859dc8cfcfd57241db625523aac80695fb8665aba71a635430cc82ca7"
   end
 
   def install
