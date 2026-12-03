@@ -1,26 +1,26 @@
 # Generated through hack/update-codegen.sh. Don't edit manually.
 # Next line is used to identify version of the file.
-# event_version:1.24.1
+# event_version:1.24.2
 require "fileutils"
 
 class Event < Formula
   homepage "https://github.com/knative-extensions/kn-plugin-event"
 
-  v = "knative-v1.24.1"
+  v = "knative-v1.24.2"
   version v
 
   if OS.mac? && Hardware::CPU.intel?
     url "https://github.com/knative-extensions/kn-plugin-event/releases/download/#{v}/kn-event-darwin-amd64"
-    sha256 "3055169a10999511a1a65b35daf21c74caecf20d9218d4f96e014b87c13f5a9b"
+    sha256 "6d89ea8838fdc07c1febb909bb39fa523be2f2000d5548188edd1db5101c1fc2"
   elsif OS.mac? && Hardware::CPU.arm?
     url "https://github.com/knative-extensions/kn-plugin-event/releases/download/#{v}/kn-event-darwin-arm64"
-    sha256 "c62dd8eeba686b745ebcf5d597565148f7d1cd0432821a01c9385526802c4001"
+    sha256 "79e55cc57d443d89f46f5f92b669f6a5a034e7c0ff374b8ef2ad5a60dcdef5a2"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://github.com/knative-extensions/kn-plugin-event/releases/download/#{v}/kn-event-linux-arm64"
-    sha256 "5929c6ccba865502515752867a0eb4bbbf34bc4b8d148af7432fd70506f9e42c"
+    sha256 "639d1ec9d60458f101afaefc6a901ba036e2ddda2798d09a75dc12dcbac422b2"
   else
     url "https://github.com/knative-extensions/kn-plugin-event/releases/download/#{v}/kn-event-linux-amd64"
-    sha256 "39b403b29371f43ff8c6cbc39828bf52332e8d638b659114d4b9c38b0ccf9345"
+    sha256 "3144d1167fcc7188ed73b12654e742a0ba5b1471dcaca7f03e59d536a8197ab3"
   end
 
   def install
